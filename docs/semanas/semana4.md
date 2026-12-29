@@ -31,21 +31,21 @@ una e incorporará los resultados a la estrategia de pruebas.
    `npm run <módulo>:prepare`.
 4. Lea el `README.md` de cada módulo, en particular la sección **Explorar la ABP**: indica cómo
    apuntar la herramienta a la ABP, dónde iniciar sesión y cómo obtener las credenciales del archivo
-   `.env`.
+   `.env.sesion`.
 
 ## Actividades
 
 1. **_Monkey_.** Configure el _monkey_ para que explore la versión base de la ABP: que inicie sesión
-   con el administrador del archivo `.env` antes de la primera acción y explore el panel de
+   con el administrador del archivo `.env.sesion` antes de la primera acción y explore el panel de
    administración (`/ghost/`). Defina los parámetros de la ejecución (cantidad de eventos de cada
    tipo y espera entre eventos).
 2. **_Ripper_.** Configure el _ripper_ de la misma forma: que inicie sesión con el administrador del
-   archivo `.env` antes de explorar y recorra el panel de administración. Defina la profundidad de la
-   exploración, sus presupuestos y los demás parámetros. Una exploración que se detiene por su
-   presupuesto continúa desde el mismo punto con `npm run ripper:resume`.
+   archivo `.env.sesion` antes de explorar y recorra el panel de administración. Defina la
+   profundidad de la exploración, sus presupuestos y los demás parámetros. Una exploración que se
+   detiene por su presupuesto continúa desde el mismo punto con `npm run ripper:resume`.
 3. **Cambios al código base.** Documente en el `README.md` de cada módulo todo cambio que haga a su
-   código base (por ejemplo, el inicio de sesión): qué se cambió y para qué. Las URL y las
-   credenciales de la ABP se obtienen solo del archivo `.env`.
+   código base (por ejemplo, el inicio de sesión): qué se cambió y para qué. Las URL de la ABP se
+   obtienen solo del archivo `.env`, y las credenciales del administrador, solo de `.env.sesion`.
 4. **Ejecuciones con varias semillas.** Ejecute cada herramienta con al menos tres semillas
    distintas (`npm run monkey:test` y `npm run ripper:test`). Cada semilla reportada debe ser
    reproducible: dos ejecuciones con la misma semilla y los mismos parámetros recorren la misma
@@ -107,9 +107,9 @@ La evaluación sigue las [reglas de juego](reglas) del proyecto, incluidas sus _
 
 ### 1. _Monkey_ [30 puntos]
 
-- **1.1 Ejecución [10 puntos].** El _monkey_ inicia sesión con el administrador del archivo `.env` y
-  explora el panel de administración de la versión base. Con cada semilla del reporte, dos ejecuciones
-  con los mismos parámetros recorren la misma secuencia de eventos.
+- **1.1 Ejecución [10 puntos].** El _monkey_ inicia sesión con el administrador del archivo
+  `.env.sesion` y explora el panel de administración de la versión base. Con cada semilla del
+  reporte, dos ejecuciones con los mismos parámetros recorren la misma secuencia de eventos.
 - **1.2 `README.md` [5 puntos].** El `README.md` del módulo indica la semilla principal, los
   parámetros de la ejecución, los comandos para ejecutarla y cada cambio al código base con su
   propósito.
@@ -121,9 +121,9 @@ La evaluación sigue las [reglas de juego](reglas) del proyecto, incluidas sus _
 
 ### 2. _Ripper_ [30 puntos]
 
-- **2.1 Ejecución [10 puntos].** El _ripper_ inicia sesión con el administrador del archivo `.env` y
-  recorre el panel de administración de la versión base. Con cada semilla del reporte, dos ejecuciones
-  con los mismos parámetros recorren la misma secuencia de eventos.
+- **2.1 Ejecución [10 puntos].** El _ripper_ inicia sesión con el administrador del archivo
+  `.env.sesion` y recorre el panel de administración de la versión base. Con cada semilla del
+  reporte, dos ejecuciones con los mismos parámetros recorren la misma secuencia de eventos.
 - **2.2 `README.md` [5 puntos].** El `README.md` del módulo indica la semilla principal, los
   parámetros de la ejecución, los comandos para ejecutarla y cada cambio al código base con su
   propósito.
