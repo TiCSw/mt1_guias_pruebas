@@ -34,7 +34,7 @@ evalúan.
 | El _release_ no existe o se publicó después del plazo, o los documentos se entregaron después del plazo. | −15 |
 | El repositorio contiene archivos no permitidos: binarios, multimedia, documentos, dependencias o resultados de ejecución. Por ejemplo: `.pdf`, `.docx`, `.xlsx`, `.png`, `.jpg`, `.gif`, `.mp4`, `.mov`, `.zip`, `node_modules/`, `screenshots/`, `cypress/videos/`, `test-results/`, `playwright-report/`, `backstop_data/bitmaps_*/`, `results/`. | −20 |
 | Se modificaron archivos protegidos del repositorio (los lista el `README.md` de la raíz del repositorio). | −20 |
-| Una URL o una credencial de la ABP está escrita en un archivo distinto del `.env` del repositorio. | −20 |
+| Una URL de la ABP está escrita en un archivo distinto del `.env` del repositorio, o una credencial del administrador en un archivo distinto del `.env.sesion`. | −20 |
 | Un módulo no parte del código base que instalan los _workflows_ del repositorio. | −20 |
 | Las pruebas no se ejecutan con los scripts de la raíz y la ABP levantada, o requieren pasos manuales adicionales. | −20 |
 | Un documento no está en formato `.pdf`, o un enlace no se puede abrir sin solicitar permisos. | −10 |

@@ -32,8 +32,8 @@ antes de adoptar uno.
    - `kraken`.
 3. Instale y prepare cada módulo desde la raíz del repositorio: `npm run <módulo>:install` y
    `npm run <módulo>:prepare`.
-4. Lea el `README.md` de cada módulo: explica cómo las pruebas obtienen la URL y las credenciales de
-   la ABP del archivo `.env` y cómo se ejecutan.
+4. Lea el `README.md` de cada módulo: explica cómo las pruebas obtienen la URL de la ABP del archivo
+   `.env` y las credenciales del administrador del archivo `.env.sesion`, y cómo se ejecutan.
 
 ## Actividades
 
@@ -55,8 +55,9 @@ antes de adoptar uno.
      _When_ (acciones) y uno _Then_ (validaciones), en ese orden. En la herramienta basada en scripts,
      el cuerpo de la prueba se divide con los comentarios `// Given`, `// When` y `// Then`. En Kraken
      son los pasos del escenario; `And` y `But` continúan el bloque anterior.
-6. **Configuración.** Las pruebas obtienen la URL y las credenciales de la ABP del archivo `.env` del
-   repositorio, como indica el `README.md` de cada módulo. Ningún otro archivo contiene esos valores.
+6. **Configuración.** Las pruebas obtienen la URL de la ABP del archivo `.env` y las credenciales
+   del administrador del archivo `.env.sesion`, como indica el `README.md` de cada módulo; ningún
+   otro archivo contiene esos valores.
 7. **Ejecución.** Ejecute los cuarenta escenarios sobre la versión base. Cada prueba debe terminar
    como **exitosa** (el oráculo confirmó el resultado esperado) o **fallida** (el oráculo detectó un
    resultado distinto del esperado). Una prueba que no puede ejecutarse completa (error de sintaxis,
